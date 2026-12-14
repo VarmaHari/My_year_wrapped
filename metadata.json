@@ -1,0 +1,6 @@
+{
+  "name": "2026 Wrapped — Learning, Building & Exploring",
+  "description": "An interactive, animated year-in-review celebrating 2026: places visited across India, technologies mastered, projects built, and personal growth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
